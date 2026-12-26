@@ -2,9 +2,9 @@
 
 Plateforme d'analyse décisionnelle et assistant documentaire pour une institution financière **fictive** de la zone UEMOA : data engineering, BI, machine learning et RAG dans un seul pipeline reproductible.
 
-**Fatoumata Gassama** - En fin de cycle de Master 2 Intelligence Artificielle, Dakar Institute of Technology
+**Fatoumata Gassama**  En fin de cycle de Master Intelligence Artificielle, Dakar Institute of Technology
 
-> Projet personnel, sans lien avec l'UEMOA, la BCEAO ou une banque. Toutes les données et tous les documents sont inventés.
+> Projet personnel, sans lien avec l'UEMOA, la BCEAO ou une banque. Toutes les données et tous les documents sont fictifs.
 
 ![Page Pilotage](reports/captures/1_pilotage.png)
 
