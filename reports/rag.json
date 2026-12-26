@@ -1,0 +1,295 @@
+{
+  "embeddings": "lsa",
+  "seuil_de_refus": 0.4,
+  "questions_test": 38,
+  "recherche": {
+    "texte": {
+      "rappel_1": 0.9,
+      "rappel_4": 0.9666666666666667,
+      "mrr_10": 0.925
+    },
+    "vecteur": {
+      "rappel_1": 0.8333333333333334,
+      "rappel_4": 0.9333333333333333,
+      "mrr_10": 0.8705555555555554
+    },
+    "hybride": {
+      "rappel_1": 0.8333333333333334,
+      "rappel_4": 0.9333333333333333,
+      "mrr_10": 0.89
+    }
+  },
+  "reponse_correcte_et_bien_citee": 0.8666666666666667,
+  "refus_corrects_hors_corpus": 0.625,
+  "refus_a_tort": 0.13333333333333333,
+  "nb_questions_corpus": 30,
+  "nb_questions_hors_corpus": 8,
+  "detail": [
+    {
+      "question": "Quels documents faut-il pour ouvrir un compte de particulier ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Pour ouvrir un compte, un particulier présente une pièce d'identité en cours de validité, un justificatif de domicile de moins de trois mois et deux photos d'identité. Un professionnel ajoute son extrait de registre du commerce. Une PME fournit en plus ses statuts et la liste de ses bénéficiaires effectifs. [1]"
+    },
+    {
+      "question": "Sous quel délai un nouveau compte est-il activé ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le compte est activé dans un délai de 48 heures ouvrées après réception d'un dossier complet. Si une pièce manque, le conseiller prévient le client le jour même et le dossier reste ouvert 30 jours avant d'être archivé. [1]"
+    },
+    {
+      "question": "Peut-on ouvrir un compte pour un enfant ?",
+      "dans_le_corpus": true,
+      "correct": false,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Qui décide de refuser l'ouverture d'un compte ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le refus d'ouverture est décidé par le responsable d'agence. Il est notifié par écrit au demandeur dans un délai de 5 jours ouvrés et consigné dans le registre des refus. [1]"
+    },
+    {
+      "question": "Quelle part du revenu les mensualités peuvent-elles représenter ?",
+      "dans_le_corpus": true,
+      "correct": false,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Quelle est la durée maximale d'un prêt à la consommation ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "La durée maximale d'un crédit à la consommation est de 60 mois. Le taux nominal annuel de référence est de 9,5 %. Une assurance décès et invalidité est obligatoire au-delà de 2 millions de FCFA. [1]"
+    },
+    {
+      "question": "Quel apport faut-il pour un crédit immobilier ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le crédit habitat est accordé sur 20 ans au maximum, avec un apport personnel d'au moins 15 % du prix du bien. Une hypothèque de premier rang est exigée comme garantie. [1]"
+    },
+    {
+      "question": "Quelle part d'un investissement le crédit équipement finance-t-il ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le crédit équipement finance jusqu'à 80 % du montant hors taxes de l'investissement. La PME doit présenter ses trois derniers bilans et un plan de trésorerie sur 12 mois. [1]"
+    },
+    {
+      "question": "Y a-t-il une pénalité si je rembourse mon crédit plus tôt ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le client peut rembourser son crédit par anticipation à tout moment. L'indemnité est égale à 2 % du capital restant dû. Elle n'est pas appliquée en cas de décès, d'invalidité ou de perte d'emploi. [1]"
+    },
+    {
+      "question": "À partir de quand une créance est-elle en souffrance ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Une créance est classée en souffrance lorsque son retard dépasse 90 jours. Elle est alors transférée du conseiller au service recouvrement, qui devient l'unique interlocuteur du client. [1]"
+    },
+    {
+      "question": "Combien de fois peut-on restructurer un crédit ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Une restructuration peut être proposée une seule fois sur la durée du crédit. Elle allonge la durée de 24 mois au maximum et suppose le paiement préalable d'au moins une échéance en retard. [1]"
+    },
+    {
+      "question": "Quand un dossier passe-t-il au contentieux ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le dossier passe au contentieux après 180 jours de retard et après échec d'une mise en demeure restée sans réponse pendant 15 jours. La décision est signée par le directeur des risques. [1]"
+    },
+    {
+      "question": "Quel taux de provision pour 200 jours de retard ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le taux de provision interne est de 20 % entre 91 et 180 jours de retard, de 50 % entre 181 et 360 jours, et de 100 % au-delà. La valeur des garanties est déduite de la base de calcul. [1]"
+    },
+    {
+      "question": "Que faire en cas de soupçon de blanchiment ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Tout collaborateur qui soupçonne une opération de blanchiment prévient le correspondant conformité dans les 24 heures. Le client ne doit jamais être informé de cette démarche. Le correspondant décide seul de la transmission aux autorités. [1]"
+    },
+    {
+      "question": "À partir de quel montant en espèces faut-il justifier l'origine des fonds ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Toute opération en espèces supérieure ou égale à 5 millions de FCFA exige un justificatif de l'origine des fonds. Les opérations fractionnées sur 7 jours glissants sont additionnées pour apprécier ce seuil. [1]"
+    },
+    {
+      "question": "À quelle fréquence actualiser le dossier d'un client à risque élevé ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le dossier d'un client à risque faible est actualisé tous les 5 ans, celui d'un client à risque moyen tous les 3 ans et celui d'un client à risque élevé tous les ans. [1]"
+    },
+    {
+      "question": "Combien d'heures de formation anti-blanchiment par an ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Chaque collaborateur suit une formation annuelle de 4 heures sur la lutte contre le blanchiment. Un score minimal de 80 % est requis à l'évaluation finale. [1]"
+    },
+    {
+      "question": "Comment déposer une réclamation ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Une réclamation peut être déposée en agence, par téléphone, par courriel ou dans l'application mobile. Un numéro de suivi est remis immédiatement au client. [1]"
+    },
+    {
+      "question": "Quel geste commercial un chef d'agence peut-il accorder ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le chef d'agence peut accorder un geste commercial jusqu'à 25 000 FCFA. Au-delà, l'accord du directeur régional est nécessaire. Tout geste est justifié dans l'outil de suivi. [1]"
+    },
+    {
+      "question": "Que faire d'un ordinateur infecté ?",
+      "dans_le_corpus": true,
+      "correct": false,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Peut-on saisir des données clients dans une IA externe ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Aucune donnée client ne peut être saisie dans un outil d'intelligence artificielle externe non approuvé. Les réponses d'un assistant interne doivent citer leurs sources et être vérifiées par un collaborateur avant toute décision. [1]"
+    },
+    {
+      "question": "Combien de jours de télétravail par semaine ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le télétravail est limité à 2 jours par semaine et nécessite l'usage du réseau privé virtuel de la banque. Les documents confidentiels ne sont pas imprimés à domicile. [1]"
+    },
+    {
+      "question": "Combien coûte la tenue de compte d'une PME ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Les frais de tenue de compte sont de 1 500 FCFA par mois pour un particulier, de 4 000 FCFA pour un professionnel et de 10 000 FCFA pour une PME. Ils sont offerts aux moins de 25 ans. [1]"
+    },
+    {
+      "question": "Quel est le prix d'un virement vers une autre banque ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le virement interne est gratuit. Un virement vers une autre banque de la zone est facturé 1 000 FCFA en ligne et 3 000 FCFA en agence. [1]"
+    },
+    {
+      "question": "Quel est le plafond quotidien d'un transfert mobile ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Un transfert vers un portefeuille mobile est facturé 1 % de son montant, avec un maximum de 2 500 FCFA. Le plafond est de 1 million de FCFA par jour. [1]"
+    },
+    {
+      "question": "Quel est le taux d'intérêt du découvert ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le découvert autorisé est plafonné à 50 % du revenu mensuel domicilié. Les intérêts débiteurs sont de 12 % par an. Un dépassement non autorisé entraîne des frais fixes de 5 000 FCFA. [1]"
+    },
+    {
+      "question": "Combien de temps faut-il pour fermer un compte ?",
+      "dans_le_corpus": true,
+      "correct": false,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Qui active le plan de continuité ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Le plan de continuité est activé par le directeur général, ou par le directeur des opérations en son absence. L'activation est décidée lorsqu'une interruption menace de durer plus de 4 heures. [1]"
+    },
+    {
+      "question": "En combien de temps les distributeurs doivent-ils être rétablis ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Les paiements et les distributeurs doivent être rétablis en 2 heures. Le système central est rétabli en 4 heures avec une perte de données limitée à 15 minutes. Les outils bureautiques sont rétablis en 24 heures. [1]"
+    },
+    {
+      "question": "Combien de tests du plan de continuité par an ?",
+      "dans_le_corpus": true,
+      "correct": true,
+      "refus": false,
+      "reponse": "Un test complet du plan est réalisé deux fois par an. Un compte rendu est remis au comité des risques sous 30 jours et les écarts constatés sont corrigés sous 90 jours. [1]"
+    },
+    {
+      "question": "Quel est le cours du Bitcoin aujourd'hui ?",
+      "dans_le_corpus": false,
+      "correct": true,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Quel est le salaire d'un conseiller clientèle ?",
+      "dans_le_corpus": false,
+      "correct": false,
+      "refus": false,
+      "reponse": "Le compte est activé dans un délai de 48 heures ouvrées après réception d'un dossier complet. Si une pièce manque, le conseiller prévient le client le jour même et le dossier reste ouvert 30 jours avant d'être archivé. [1]"
+    },
+    {
+      "question": "La banque propose-t-elle des bourses d'études ?",
+      "dans_le_corpus": false,
+      "correct": true,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Combien d'agences la banque possède-t-elle au Togo ?",
+      "dans_le_corpus": false,
+      "correct": false,
+      "refus": false,
+      "reponse": "Le virement interne est gratuit. Un virement vers une autre banque de la zone est facturé 1 000 FCFA en ligne et 3 000 FCFA en agence. [1]"
+    },
+    {
+      "question": "Quel est le taux du crédit agricole ?",
+      "dans_le_corpus": false,
+      "correct": false,
+      "refus": false,
+      "reponse": "Les mensualités de crédit ne doivent pas dépasser 35 % du revenu net mensuel de l'emprunteur. Une dérogation jusqu'à 40 % est possible avec l'accord du comité de crédit régional. [1]"
+    },
+    {
+      "question": "Quelle est la prime de fin d'année des employés ?",
+      "dans_le_corpus": false,
+      "correct": true,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Qui a gagné la dernière Coupe d'Afrique ?",
+      "dans_le_corpus": false,
+      "correct": true,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    },
+    {
+      "question": "Combien de jours de congés payés par an ?",
+      "dans_le_corpus": false,
+      "correct": true,
+      "refus": true,
+      "reponse": "Je n'ai pas trouvé cette information dans les documents disponibles."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Versions testées avec Python 3.13 (Linux) et 3.14 (Windows)
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+shap==0.54.1
+psycopg[binary]==3.3.10
+streamlit==1.69.0
+plotly==7.2.0
+joblib==1.6.0
+pytest==9.1.1
+# Facultatif, pour EMBEDDINGS=sentence-transformers :
+# sentence-transformers

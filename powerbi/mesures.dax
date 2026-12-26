@@ -1,0 +1,74 @@
+// UEMOA Intelligence Hub - mesures Power BI
+// Coller dans la vue de requête DAX, exécuter, puis comparer à valeurs_de_controle_2025.csv.
+// Ensuite, ajouter les mesures au modèle (bouton de mise à jour du modèle).
+DEFINE
+    MEASURE fait_situation_mensuelle[Dernière situation] =
+        CALCULATE ( MAX ( fait_situation_mensuelle[date_situation] ), ALL ( dim_client ), ALL ( dim_agence ) )
+
+    // Mesures semi-additives : on prend la dernière situation, on n'additionne jamais les mois
+    MEASURE fait_situation_mensuelle[Clients actifs] =
+        VAR d = [Dernière situation]
+        RETURN CALCULATE ( COUNTROWS ( fait_situation_mensuelle ), fait_situation_mensuelle[date_situation] = d )
+
+    MEASURE fait_situation_mensuelle[Total dépôts] =
+        VAR d = [Dernière situation]
+        RETURN CALCULATE ( SUM ( fait_situation_mensuelle[solde_depots] ), fait_situation_mensuelle[date_situation] = d )
+
+    MEASURE fait_situation_mensuelle[Total crédits] =
+        VAR d = [Dernière situation]
+        RETURN CALCULATE ( SUM ( fait_situation_mensuelle[encours_credit] ), fait_situation_mensuelle[date_situation] = d )
+
+    MEASURE fait_situation_mensuelle[Crédits en retard 90 j] =
+        VAR d = [Dernière situation]
+        RETURN
+            CALCULATE (
+                SUM ( fait_situation_mensuelle[encours_credit] ),
+                fait_situation_mensuelle[date_situation] = d,
+                fait_situation_mensuelle[jours_retard] > 90
+            )
+
+    MEASURE fait_situation_mensuelle[Taux de retard 90 j] =
+        DIVIDE ( [Crédits en retard 90 j], [Total crédits] )
+
+    MEASURE fait_situation_mensuelle[Ratio crédits / dépôts] =
+        DIVIDE ( [Total crédits], [Total dépôts] )
+
+    MEASURE fait_transaction[Nombre d'opérations] = COUNTROWS ( fait_transaction )
+
+    MEASURE fait_transaction[Volume des opérations] = SUM ( fait_transaction[montant] )
+
+    MEASURE fait_transaction[Commissions] = SUM ( fait_transaction[commission] )
+
+    MEASURE fait_transaction[Commissions N-1] =
+        CALCULATE ( [Commissions], SAMEPERIODLASTYEAR ( dim_date[date_jour] ) )
+
+    MEASURE fait_transaction[Évolution commissions] =
+        DIVIDE ( [Commissions] - [Commissions N-1], [Commissions N-1] )
+
+    MEASURE dim_client[Clients perdus] =
+        CALCULATE ( COUNTROWS ( dim_client ), TREATAS ( VALUES ( dim_date[date_jour] ), dim_client[date_cloture] ) )
+
+    MEASURE fait_transaction[Alertes anomalies] =
+        CALCULATE ( COUNTROWS ( fait_transaction ), TREATAS ( VALUES ( score_anomalie[transaction_id] ), fait_transaction[transaction_id] ) )
+
+    MEASURE score_churn[Clients à contacter] =
+        CALCULATE ( COUNTROWS ( score_churn ), score_churn[cible_campagne] = TRUE () )
+
+// Contrôle : une ligne pour 2025, à comparer au fichier de valeurs
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "Clients actifs", [Clients actifs],
+        "Total dépôts", [Total dépôts],
+        "Total crédits", [Total crédits],
+        "Ratio crédits / dépôts", [Ratio crédits / dépôts],
+        "Taux de retard 90 j", [Taux de retard 90 j],
+        "Nombre d'opérations", [Nombre d'opérations],
+        "Volume des opérations", [Volume des opérations],
+        "Commissions", [Commissions],
+        "Commissions N-1", [Commissions N-1],
+        "Clients perdus", [Clients perdus],
+        "Alertes anomalies", [Alertes anomalies]
+    ),
+    dim_date[annee] = 2025
+)

@@ -1,0 +1,127 @@
+{
+  "definition": "Clôture du compte dans les 92 jours suivant la date de référence",
+  "effectifs": {
+    "entrainement": {
+      "lignes": 13147,
+      "departs": 343,
+      "taux": 0.026089602190613827
+    },
+    "validation": {
+      "lignes": 4340,
+      "departs": 119,
+      "taux": 0.027419354838709678
+    },
+    "test": {
+      "lignes": 4316,
+      "departs": 107,
+      "taux": 0.02479147358665431
+    }
+  },
+  "modele_retenu": "Régression logistique",
+  "validation_juin_2025": {
+    "Référence (taux moyen)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.027419354838709678,
+      "brier": 0.026669302061043728,
+      "precision_top10": 0.027649769585253458,
+      "rappel_top10": 0.10084033613445378,
+      "lift_top10": 1.0084033613445378
+    },
+    "Régression logistique": {
+      "roc_auc": 0.6824919022335302,
+      "pr_auc": 0.08572987419711128,
+      "brier": 0.02610456850557422,
+      "precision_top10": 0.07373271889400922,
+      "rappel_top10": 0.2689075630252101,
+      "lift_top10": 2.6890756302521006
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.6910843939565876,
+      "pr_auc": 0.07462347648863238,
+      "brier": 0.026234531760691987,
+      "precision_top10": 0.06912442396313365,
+      "rappel_top10": 0.25210084033613445,
+      "lift_top10": 2.521008403361345
+    }
+  },
+  "test_septembre_2025": {
+    "Référence (taux moyen)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.02479147358665431,
+      "brier": 0.024179507304363315,
+      "precision_top10": 0.018561484918793503,
+      "rappel_top10": 0.07476635514018691,
+      "lift_top10": 0.748704382331895
+    },
+    "Régression logistique": {
+      "roc_auc": 0.7270646123238366,
+      "pr_auc": 0.10761053819234877,
+      "brier": 0.02344085225954416,
+      "precision_top10": 0.08352668213457076,
+      "rappel_top10": 0.3364485981308411,
+      "lift_top10": 3.3691697204935274
+    },
+    "Gradient boosting": {
+      "roc_auc": 0.7140850824779122,
+      "pr_auc": 0.11967701099882669,
+      "brier": 0.02341266661732066,
+      "precision_top10": 0.08120649651972157,
+      "rappel_top10": 0.32710280373831774,
+      "lift_top10": 3.27558167270204
+    }
+  },
+  "intervalles_95_test": {
+    "roc_auc": [
+      0.6795830722443701,
+      0.7720371648324243
+    ],
+    "pr_auc": [
+      0.06462767978179125,
+      0.1683526923312839
+    ],
+    "rappel_top10": [
+      0.24323012332721072,
+      0.4257786215514755
+    ]
+  },
+  "calibration_test": [
+    {
+      "predit": 0.006614295928784236,
+      "observe": 0.0023148148148148147
+    },
+    {
+      "predit": 0.012574563167369202,
+      "observe": 0.01738122827346466
+    },
+    {
+      "predit": 0.01889024158193695,
+      "observe": 0.013904982618771726
+    },
+    {
+      "predit": 0.028197317335706653,
+      "observe": 0.03244495944380069
+    },
+    {
+      "predit": 0.054389140355947954,
+      "observe": 0.05793742757821553
+    }
+  ],
+  "importance_shap": {
+    "Tendance d'activité": 0.2689608061163561,
+    "Réclamations sur 12 mois": 0.22925882426776686,
+    "Opérations sur 60 jours": 0.22839569185575098,
+    "Ancienneté": 0.216411488247478,
+    "Variation du solde sur 3 mois": 0.19865823549070255,
+    "Nombre de produits": 0.16946899302927665,
+    "Banque mobile": 0.06872187661492529,
+    "Segment PME": 0.05125465657452221,
+    "Part du canal mobile": 0.03548056980377451,
+    "Crédit en cours": 0.025779611263499123,
+    "Jours depuis la dernière opération": 0.023530773665541575,
+    "Segment professionnel": 0.018758101122778537,
+    "Niveau de revenu": 0.0169228395935434,
+    "Jours de retard": 0.01494655572045935,
+    "Âge": 0.011948179002135236,
+    "Solde en mois de revenu": 0.008630328997972208
+  }
+}

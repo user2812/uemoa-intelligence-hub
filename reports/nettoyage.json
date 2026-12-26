@@ -1,0 +1,16 @@
+{
+  "transactions": {
+    "lignes_recues": 387126,
+    "doublons_supprimes": 1926,
+    "dates_format_francais_converties": 3852,
+    "codes_pays_normalises": 3853,
+    "canaux_manquants": 3082,
+    "montants_negatifs_corriges": 1155,
+    "lignes_rejetees": 60,
+    "lignes_conservees": 385140
+  },
+  "clients": {
+    "segments_normalises": 250,
+    "revenus_imputes_mediane_segment": 150
+  }
+}

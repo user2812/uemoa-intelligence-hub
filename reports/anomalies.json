@@ -1,0 +1,30 @@
+{
+  "periode_test": "Juillet à décembre 2025",
+  "operations_testees": 60391,
+  "anomalies_injectees": 280,
+  "budget_alertes": 0.005,
+  "isolation_forest": {
+    "alertes": 264,
+    "precision": 0.6818181818181818,
+    "rappel": 0.6428571428571429,
+    "pr_auc": 0.6237384479048355,
+    "rappel_par_type": {
+      "montant inhabituel": 0.7671232876712328,
+      "pays et heure atypiques": 1.0,
+      "rafale": 0.3515625
+    },
+    "rafales_reperees_au_moins_une_alerte": 0.7916666666666666
+  },
+  "regle_montant_seul": {
+    "alertes": 157,
+    "precision": 0.31210191082802546,
+    "rappel": 0.175,
+    "pr_auc": 0.17292371288964242,
+    "rappel_par_type": {
+      "montant inhabituel": 0.6712328767123288,
+      "pays et heure atypiques": 0.0,
+      "rafale": 0.0
+    },
+    "rafales_reperees_au_moins_une_alerte": 0.0
+  }
+}
